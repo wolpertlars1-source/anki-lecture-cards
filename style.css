@@ -1,0 +1,14 @@
+.card { font-family: -apple-system, "SF Pro Text", Helvetica, Arial, sans-serif; font-size: 24px;
+  line-height: 1.5; color: #1f1f1f; background: #ffffff; text-align: left; padding: 20px; }
+.meta { font-size: 15px; color: #8a8a8a; margin-bottom: 14px; }
+.frage { font-size: 27px; font-weight: 700; }
+hr#answer { border: none; border-top: 1px solid #ddd; margin: 20px 0; }
+.antwort b { color: #1a5fd0; }
+.antwort ul { margin: 6px 0; padding-left: 28px; }
+.antwort li { margin: 4px 0; }
+.falle { margin-top: 20px; font-size: 21px; color: #c62828; }
+.falle b, .falle .t { color: #c62828; font-weight: 700; }
+.nightMode.card, .night_mode .card, .card.nightMode { color: #ececec; background: #1e1e1e; }
+.nightMode .antwort b, .night_mode .antwort b { color: #7fb0ff; }
+.nightMode .falle, .night_mode .falle, .nightMode .falle .t, .night_mode .falle .t { color: #ff8a80; }
+.nightMode hr#answer, .night_mode hr#answer { border-top-color: #444; }
